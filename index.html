@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artificial Intelligence — Conference</title>
+    <meta name="description" content="Conference on Artificial Intelligence: history, how it works, use cases, economic revolution, risks, and the future.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Progress Bar -->
+    <div class="progress-bar" id="progressBar"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-icon"><i class="fas fa-brain"></i></span>
+                <span class="logo-text">AI<span class="logo-accent">Conf</span></span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#what-is-ai" data-i18n="nav.what">What is AI?</a></li>
+                <li><a href="#history" data-i18n="nav.history">History</a></li>
+                <li><a href="#how-it-works" data-i18n="nav.how">How It Works</a></li>
+                <li><a href="#use-cases" data-i18n="nav.cases">Use Cases</a></li>
+                <li><a href="#revolution" data-i18n="nav.revolution">Revolution</a></li>
+                <li><a href="#risks" data-i18n="nav.risks">Risks</a></li>
+                <li><a href="#future" data-i18n="nav.future">Future</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn-icon" id="searchToggle" aria-label="Search">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button class="btn-icon" id="themeToggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="btn-icon" id="tocToggle" aria-label="Table of contents">
+                    <i class="fas fa-list"></i>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="searchOverlay">
+        <div class="search-container">
+            <div class="search-input-wrapper">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" id="searchInput" placeholder="Search the conference..." autocomplete="off">
+                <button class="btn-icon" id="searchClose" aria-label="Close search">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="search-results" id="searchResults"></div>
+        </div>
+    </div>
+
+    <!-- Table of Contents Sidebar -->
+    <aside class="toc-sidebar" id="tocSidebar">
+        <div class="toc-header">
+            <h3>Table of Contents</h3>
+            <button class="btn-icon" id="tocClose" aria-label="Close">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <nav class="toc-nav" id="tocNav"></nav>
+    </aside>
+    <div class="toc-overlay" id="tocOverlay"></div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-bg">
+                <div class="hero-grid"></div>
+                <div class="hero-particles" id="heroParticles"></div>
+            </div>
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span> Conference 2026
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line">Artificial</span>
+                    <span class="title-line title-gradient">Intelligence</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Understanding the technological revolution transforming our world
+                </p>
+                <div class="hero-cta">
+                    <a href="#what-is-ai" class="btn btn-primary">
+                        <span>Get Started</span>
+                        <i class="fas fa-arrow-down"></i>
+                    </a>
+                    <a href="#future" class="btn btn-outline">
+                        <span>Skip to the Future</span>
+                        <i class="fas fa-rocket"></i>
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="15.7">0</span>
+                        <span class="stat-unit">trillion $</span>
+                        <span class="stat-label">Projected economic impact by 2030</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="97">0</span>
+                        <span class="stat-unit">%</span>
+                        <span class="stat-label">Of enterprises investing in AI</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="800">0</span>
+                        <span class="stat-unit">M+</span>
+                        <span class="stat-label">Jobs transformed by AI by 2030</span>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span>Scroll</span>
+                <div class="scroll-mouse">
+                    <div class="scroll-wheel"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: What is AI? -->
+        <section id="what-is-ai" class="content-section">
+            <div class="section-container">
+                <div class="section-header reveal">
+                    <span class="section-number">01</span>
+                    <h2>What is Artificial Intelligence?</h2>
+                    <p class="section-intro">
+                        AI is the ability of a machine to imitate human cognitive functions such as learning, reasoning, and problem-solving.
+                    </p>
+                </div>
+                <div class="section-grid two-col reveal">
+                    <div class="card card-glass">
+                        <div class="card-icon"><i class="fas fa-robot"></i></div>
+                        <h3>Definition</h3>
+                        <p>Artificial intelligence refers to computer systems capable of performing tasks that normally require human intelligence: visual recognition, decision-making, translation, and much more.</p>
+                    </div>
+                    <div class="card card-glass">
+                        <div class="card-icon"><i class="fas fa-layer-group"></i></div>
+                        <h3>The Three Levels of AI</h3>
+                        <ul class="feature-list">
+                            <li><strong>Narrow AI (ANI)</strong> — Specialized in one task (ChatGPT, facial recognition)</li>
+                            <li><strong>General AI (AGI)</strong> — Capable of understanding and learning any human intellectual task</li>
+                            <li><strong>Super AI (ASI)</strong> — Would surpass human intelligence in all domains</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="section-grid three-col reveal">
+                    <div class="card card-gradient">
+                        <div class="card-icon"><i class="fas fa-brain"></i></div>
+                        <h3>Machine Learning</h3>
+                        <p>Algorithms learn from data without being explicitly programmed for each task.</p>
+                    </div>
+                    <div class="card card-gradient">
+                        <div class="card-icon"><i class="fas fa-project-diagram"></i></div>
+                        <h3>Deep Learning</h3>
+                        <p>Deep neural networks inspired by the human brain to process complex data.</p>
+                    </div>
+                    <div class="card card-gradient">
+                        <div class="card-icon"><i class="fas fa-language"></i></div>
+                        <h3>NLP & Gen AI</h3>
+                        <p>Natural language processing and generative AI that create text, images, code, and music.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: History of AI -->
+        <section id="history" class="content-section section-alt">
+            <div class="section-container">
+                <div class="section-header reveal">
+                    <span class="section-number">02</span>
+                    <h2>History of Artificial Intelligence</h2>
+                    <p class="section-intro">
+                        From Greek mythology to transformers, AI has undergone a fascinating evolution marked by winters and springs.
+                    </p>
+                </div>
+                <div class="timeline reveal" id="timeline">
+                    <div class="timeline-item" data-year="1950">
+                        <div class="timeline-content">
+                            <h3>Turing Test</h3>
+                            <p>Alan Turing publishes "Computing Machinery and Intelligence" and proposes the famous test to evaluate a machine's intelligence.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-year="1956">
+                        <div class="timeline-content">
+                            <h3>Birth of AI</h3>
+                            <p>The Dartmouth Conference marks the official birth of the field of artificial intelligence.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-year="1997">
+                        <div class="timeline-content">
+                            <h3>Deep Blue Beats Kasparov</h3>
+                            <p>IBM's supercomputer defeats world chess champion Garry Kasparov.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-year="2012">
+                        <div class="timeline-content">
+                            <h3>Deep Learning Revolution</h3>
+                            <p>AlexNet wins ImageNet, triggering the modern deep learning revolution.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-year="2017">
+                        <div class="timeline-content">
+                            <h3>Transformers</h3>
+                            <p>Google publishes "Attention Is All You Need", introducing the Transformer architecture that changes everything.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-year="2022">
+                        <div class="timeline-content">
+                            <h3>ChatGPT</h3>
+                            <p>OpenAI launches ChatGPT, democratizing generative AI for the general public.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-year="2024">
+                        <div class="timeline-content">
+                            <h3>Multimodal AI</h3>
+                            <p>Models simultaneously understand text, image, audio, and video. AI becomes ubiquitous.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: How modern AI works -->
+        <section id="how-it-works" class="content-section">
+            <div class="section-container">
+                <div class="section-header reveal">
+                    <span class="section-number">03</span>
+                    <h2>How Modern AI Works</h2>
+                    <p class="section-intro">
+                        A deep dive into the mechanisms that bring today's artificial intelligences to life.
+                    </p>
+                </div>
+                <div class="how-it-works-diagram reveal">
+                    <div class="pipeline">
+                        <div class="pipeline-step">
+                            <div class="step-icon"><i class="fas fa-database"></i></div>
+                            <h4>Data</h4>
+                            <p>Billions of texts, images, code</p>
+                        </div>
+                        <div class="pipeline-arrow"><i class="fas fa-arrow-right"></i></div>
+                        <div class="pipeline-step">
+                            <div class="step-icon"><i class="fas fa-cogs"></i></div>
+                            <h4>Preprocessing</h4>
+                            <p>Tokenization, cleaning, normalization</p>
+                        </div>
+                        <div class="pipeline-arrow"><i class="fas fa-arrow-right"></i></div>
+                        <div class="pipeline-step">
+                            <div class="step-icon"><i class="fas fa-microchip"></i></div>
+                            <h4>Training</h4>
+                            <p>GPU/TPU, backpropagation, optimization</p>
+                        </div>
+                        <div class="pipeline-arrow"><i class="fas fa-arrow-right"></i></div>
+                        <div class="pipeline-step">
+                            <div class="step-icon"><i class="fas fa-check-circle"></i></div>
+                            <h4>Fine-tuning</h4>
+                            <p>RLHF, alignment, safety</p>
+                        </div>
+                        <div class="pipeline-arrow"><i class="fas fa-arrow-right"></i></div>
+                        <div class="pipeline-step">
+                            <div class="step-icon"><i class="fas fa-cloud-upload-alt"></i></div>
+                            <h4>Inference</h4>
+                            <p>Real-time response generation</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="section-grid two-col reveal">
+                    <div class="card">
+                        <h3><i class="fas fa-cube"></i> Transformer Architecture</h3>
+                        <p>The attention mechanism allows the model to understand context by weighing the importance of each word relative to others. It's the core of GPT, Claude, Gemini, and most modern LLMs.</p>
+                        <div class="code-block">
+                            <code>Attention(Q,K,V) = softmax(QK^T/√d_k)V</code>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h3><i class="fas fa-chart-line"></i> Scaling Laws</h3>
+                        <p>Model performance improves predictably with more data, more parameters, and more compute. This discovery has guided massive investments in AI.</p>
+                        <div class="mini-chart" id="scalingChart">
+                            <canvas id="scalingCanvas"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Use Cases -->
+        <section id="use-cases" class="content-section section-alt">
+            <div class="section-container">
+                <div class="section-header reveal">
+                    <span class="section-number">04</span>
+                    <h2>AI Use Cases</h2>
+                    <p class="section-intro">
+                        AI is already transforming every industry. Here are the most impacted sectors.
+                    </p>
+                </div>
+                <div class="use-cases-grid reveal">
+                    <div class="use-case-card">
+                        <div class="use-case-icon" style="--card-color: #3b82f6">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <h3>Healthcare</h3>
+                        <p>AI-assisted diagnosis, drug discovery, medical imaging analysis, personalized medicine.</p>
+                        <span class="use-case-stat">+40% accuracy in radiology</span>
+                    </div>
+                    <div class="use-case-card">
+                        <div class="use-case-icon" style="--card-color: #10b981">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3>Education</h3>
+                        <p>Personalized tutoring, automated grading, adaptive educational content creation.</p>
+                        <span class="use-case-stat">2x faster learning</span>
+                    </div>
+                    <div class="use-case-card">
+                        <div class="use-case-icon" style="--card-color: #f59e0b">
+                            <i class="fas fa-industry"></i>
+                        </div>
+                        <h3>Industry</h3>
+                        <p>Predictive maintenance, automated quality control, supply chain optimization.</p>
+                        <span class="use-case-stat">-30% downtime</span>
+                    </div>
+                    <div class="use-case-card">
+                        <div class="use-case-icon" style="--card-color: #8b5cf6">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Cybersecurity</h3>
+                        <p>Real-time anomaly detection, automated incident response, predictive threat analysis.</p>
+                        <span class="use-case-stat">95% faster detection</span>
+                    </div>
+                    <div class="use-case-card">
+                        <div class="use-case-icon" style="--card-color: #ec4899">
+                            <i class="fas fa-paint-brush"></i>
+                        </div>
+                        <h3>Creativity</h3>
+                        <p>Image generation, music, video, assisted design, rapid visual concept prototyping.</p>
+                        <span class="use-case-stat">10x more content produced</span>
+                    </div>
+                    <div class="use-case-card">
+                        <div class="use-case-icon" style="--card-color: #06b6d4">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Development</h3>
+                        <p>Code assistance, automated debugging, documentation generation, intelligent code review.</p>
+                        <span class="use-case-stat">+55% developer productivity</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Economic and Societal Revolution -->
+        <section id="revolution" class="content-section">
+            <div class="section-container">
+                <div class="section-header reveal">
+                    <span class="section-number">05</span>
+                    <h2>Economic and Societal Revolution</h2>
+                    <p class="section-intro">
+                        AI is not just a technology: it's a profound transformation of our economy and society.
+                    </p>
+                </div>
+                <div class="section-grid two-col reveal">
+                    <div class="card card-glass">
+                        <h3><i class="fas fa-chart-pie"></i> Economic Impact</h3>
+                        <div class="chart-container">
+                            <canvas id="economicChart"></canvas>
+                        </div>
+                        <p class="chart-caption">Estimated AI contribution to global GDP by region (2030)</p>
+                    </div>
+                    <div class="card card-glass">
+                        <h3><i class="fas fa-users"></i> Workforce Transformation</h3>
+                        <div class="stat-highlights">
+                            <div class="stat-highlight">
+                                <span class="highlight-number">300M+</span>
+                                <span class="highlight-label">Jobs impacted</span>
+                            </div>
+                            <div class="stat-highlight">
+                                <span class="highlight-number">97M</span>
+                                <span class="highlight-label">New jobs created</span>
+                            </div>
+                            <div class="stat-highlight">
+                                <span class="highlight-number">+7%</span>
+                                <span class="highlight-label">Global GDP growth</span>
+                            </div>
+                        </div>
+                        <p>Automation will particularly affect repetitive tasks, while creative and relational jobs will be augmented by AI.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Risks and Limitations -->
+        <section id="risks" class="content-section section-alt">
+            <div class="section-container">
+                <div class="section-header reveal">
+                    <span class="section-number">06</span>
+                    <h2>Risks and Limitations</h2>
+                    <p class="section-intro">
+                        Every major technology brings its share of challenges. AI is no exception.
+                    </p>
+                </div>
+                <div class="risks-grid reveal">
+                    <div class="risk-card">
+                        <div class="risk-icon"><i class="fas fa-balance-scale"></i></div>
+                        <h3>Algorithmic Bias</h3>
+                        <p>Models can amplify biases present in training data, creating discrimination.</p>
+                    </div>
+                    <div class="risk-card">
+                        <div class="risk-icon"><i class="fas fa-lock"></i></div>
+                        <h3>Privacy</h3>
+                        <p>Massive data collection for training raises ethical questions about surveillance.</p>
+                    </div>
+                    <div class="risk-card">
+                        <div class="risk-icon"><i class="fas fa-exclamation-triangle"></i></div>
+                        <h3>Disinformation</h3>
+                        <p>Deepfakes and generated content can be used to manipulate public opinion.</p>
+                    </div>
+                    <div class="risk-card">
+                        <div class="risk-icon"><i class="fas fa-bolt"></i></div>
+                        <h3>Energy Consumption</h3>
+                        <p>Training large models consumes enormous amounts of energy, with significant environmental impact.</p>
+                    </div>
+                    <div class="risk-card">
+                        <div class="risk-icon"><i class="fas fa-user-slash"></i></div>
+                        <h3>Job Loss</h3>
+                        <p>Automation could eliminate millions of jobs without an adequate social safety net.</p>
+                    </div>
+                    <div class="risk-card">
+                        <div class="risk-icon"><i class="fas fa-skull"></i></div>
+                        <h3>Existential Risk</h3>
+                        <p>Experts warn about the risk of AI not aligned with human values in the long term.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: The Future of AI -->
+        <section id="future" class="content-section">
+            <div class="section-container">
+                <div class="section-header reveal">
+                    <span class="section-number">07</span>
+                    <h2>The Future of AI</h2>
+                    <p class="section-intro">
+                        Autonomous robots, agentic AI, quantum computing: here's what lies ahead.
+                    </p>
+                </div>
+                <div class="future-grid reveal">
+                    <div class="future-card">
+                        <div class="future-image">
+                            <i class="fas fa-robot fa-3x"></i>
+                        </div>
+                        <h3>Advanced Robotics</h3>
+                        <p>Humanoid robots capable of performing complex physical tasks in the real world, from manufacturing to home care.</p>
+                        <div class="future-timeline">2025-2035</div>
+                    </div>
+                    <div class="future-card">
+                        <div class="future-image">
+                            <i class="fas fa-user-tie fa-3x"></i>
+                        </div>
+                        <h3>Agentic AI</h3>
+                        <p>Autonomous agents that plan, execute, and learn independently, managing entire projects without constant human supervision.</p>
+                        <div class="future-timeline">2025-2030</div>
+                    </div>
+                    <div class="future-card">
+                        <div class="future-image">
+                            <i class="fas fa-atom fa-3x"></i>
+                        </div>
+                        <h3>Quantum AI</h3>
+                        <p>The marriage of quantum computing and AI promises exponential computational capabilities to solve currently unsolvable problems.</p>
+                        <div class="future-timeline">2030-2040</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Conclusion -->
+        <section id="conclusion" class="content-section section-alt conclusion-section">
+            <div class="section-container">
+                <div class="section-header reveal">
+                    <span class="section-number">08</span>
+                    <h2>Conclusion</h2>
+                </div>
+                <div class="conclusion-content reveal">
+                    <div class="conclusion-quote">
+                        <i class="fas fa-quote-left"></i>
+                        <blockquote>
+                            Artificial intelligence is the last invention that humanity will ever need to make.
+                        </blockquote>
+                        <cite>— Nick Bostrom</cite>
+                    </div>
+                    <div class="conclusion-points">
+                        <div class="conclusion-point">
+                            <i class="fas fa-check-circle"></i>
+                            <p>AI is a <strong>major technological revolution</strong>, comparable to electricity or the Internet.</p>
+                        </div>
+                        <div class="conclusion-point">
+                            <i class="fas fa-check-circle"></i>
+                            <p>It offers <strong>immense opportunities</strong> in healthcare, education, industry, and science.</p>
+                        </div>
+                        <div class="conclusion-point">
+                            <i class="fas fa-check-circle"></i>
+                            <p>The <strong>risks are real</strong> and require responsible governance and appropriate regulation.</p>
+                        </div>
+                        <div class="conclusion-point">
+                            <i class="fas fa-check-circle"></i>
+                            <p>The future depends on <strong>our collective choices</strong>: AI must remain at the service of humanity.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <span class="logo-icon"><i class="fas fa-brain"></i></span>
+                <span class="logo-text">AI<span class="logo-accent">Conf</span></span>
+                <p>Artificial Intelligence Conference — 2026</p>
+            </div>
+            <div class="footer-links">
+                <h4>Navigation</h4>
+                <a href="#what-is-ai">What is AI?</a>
+                <a href="#history">History</a>
+                <a href="#how-it-works">How It Works</a>
+                <a href="#use-cases">Use Cases</a>
+            </div>
+            <div class="footer-links">
+                <h4>Learn More</h4>
+                <a href="#revolution">Revolution</a>
+                <a href="#risks">Risks</a>
+                <a href="#future">Future</a>
+                <a href="#conclusion">Conclusion</a>
+            </div>
+            <div class="footer-newsletter">
+                <h4>Stay Informed</h4>
+                <p>Receive the latest AI news.</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="your@email.com" required>
+                    <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AIConf. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
